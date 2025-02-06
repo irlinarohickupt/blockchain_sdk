@@ -6,3 +6,5 @@ counter = 0  # Initial counter
 # Fixed compatibility with new chains
 
 def scale_up(): pass # Scalability improvements
+
+def sign_transaction(tx): return tx # Signature placeholder
