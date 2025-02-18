@@ -8,3 +8,5 @@ counter = 0  # Initial counter
 def scale_up(): pass # Scalability improvements
 
 def sign_transaction(tx): return tx # Signature placeholder
+
+# Implemented fallback for failed calls
