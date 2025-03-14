@@ -12,3 +12,5 @@ def sign_transaction(tx): return tx # Signature placeholder
 # Implemented fallback for failed calls
 
 def validate_address(addr): return len(addr) > 0 # Basic address check
+
+def deploy_contract(code): pass # Contract deployment
