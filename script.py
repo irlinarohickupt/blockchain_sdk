@@ -16,3 +16,5 @@ def validate_address(addr): return len(addr) > 0 # Basic address check
 def deploy_contract(code): pass # Contract deployment
 
 gas_limit = 21000 # Default gas limit
+
+# Improved gas estimation
