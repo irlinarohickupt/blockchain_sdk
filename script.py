@@ -20,3 +20,5 @@ gas_limit = 21000 # Default gas limit
 # Improved gas estimation
 
 chain_id = 1 # Mainnet chain ID
+
+# Added multi-signature support
