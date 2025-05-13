@@ -22,3 +22,5 @@ gas_limit = 21000 # Default gas limit
 chain_id = 1 # Mainnet chain ID
 
 # Added multi-signature support
+
+counter = 0 # Initialize transaction counter
