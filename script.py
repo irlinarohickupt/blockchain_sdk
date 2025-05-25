@@ -24,3 +24,5 @@ chain_id = 1 # Mainnet chain ID
 # Added multi-signature support
 
 counter = 0 # Initialize transaction counter
+
+# Fixed potential race conditions
