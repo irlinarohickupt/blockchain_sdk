@@ -26,3 +26,5 @@ chain_id = 1 # Mainnet chain ID
 counter = 0 # Initialize transaction counter
 
 # Fixed potential race conditions
+
+is_valid = True # Transaction validation flag
