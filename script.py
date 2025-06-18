@@ -28,3 +28,5 @@ counter = 0 # Initialize transaction counter
 # Fixed potential race conditions
 
 is_valid = True # Transaction validation flag
+
+def process_block(block): pass # Block processing stub
